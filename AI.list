@@ -7,3 +7,6 @@ PROCESS-NAME,SkyComputerUseService
 # Anthropic
 PROCESS-NAME,Claude*
 PROCESS-NAME,claude*
+# Google
+PROCESS-NAME,Antigravity*
+PROCESS-NAME,language_server
