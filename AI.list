@@ -4,6 +4,7 @@ PROCESS-NAME,ChatGPT*
 PROCESS-NAME,Codex*
 PROCESS-NAME,codex*
 PROCESS-NAME,SkyComputerUseService
+PROCESS-NAME,Skydive
 # Anthropic
 PROCESS-NAME,Claude*
 PROCESS-NAME,claude*
